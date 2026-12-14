@@ -1,0 +1,19 @@
+/* Login page, dashboard and header additions. Imported after style.css. */
+.auth-wrap { display: grid; place-items: start center; }
+.authcard { width: min(440px, 100%); display: grid; gap: 1rem; }
+.auth-ic { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 18px; background: var(--accent-soft); color: var(--primary-d); }
+[data-contrast="high"] .auth-ic { color: var(--primary); }
+.pw-row { display: flex; gap: .5rem; align-items: center; } .pw-row .btn { flex: none; }
+.btn.sm { min-height: 44px; padding: .4rem .9rem; font-size: .92rem; }
+.user-chip { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--primary); color: var(--on-primary); font-weight: 800; font-size: 1.1rem; text-transform: uppercase; }
+.dash-hero { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; background: linear-gradient(135deg, var(--accent-soft), var(--card)); }
+.stats { display: flex; gap: .6rem; } .stat { display: grid; justify-items: center; gap: .1rem; min-width: 84px; padding: .6rem .8rem; border-radius: 16px; background: var(--card); border: 1.5px solid var(--line); }
+.stat b { font-size: 1.4rem; line-height: 1; } .stat span { font-size: .75rem; color: var(--muted); } .stat svg { color: var(--primary); } [data-contrast="high"] .stat svg { color: var(--primary); }
+.dash-profile { margin: 1rem 0; display: grid; gap: .8rem; } .dash-profile h2 { margin: 0; font-size: 1.1rem; display: flex; align-items: center; gap: .4rem; } .dash-profile .btn { justify-self: start; }
+.chip.static { cursor: default; background: var(--grey-s); } .chip.static small { color: var(--muted); font-weight: 600; }
+h2.flush { margin: 1.2rem 0 .2rem; } .center-btn { display: flex; margin: 1.2rem auto 0; width: fit-content; }
+.skeleton { width: 100%; height: 90px; border-radius: 16px; background: linear-gradient(90deg, var(--grey-s) 25%, var(--line) 50%, var(--grey-s) 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+/* tab bar adapts to 4 or 5 tabs */
+.tabbar { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 1fr; }
+@media (max-width: 520px) { .brand span, .login-txt { display: none; } .lang select { max-width: 5.5rem; } .tools { gap: .35rem; } }

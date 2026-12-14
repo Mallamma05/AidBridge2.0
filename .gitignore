@@ -1,0 +1,18 @@
+# node_modules/
+# dist/
+# .env
+# __pycache__/
+# venv/
+
+.env
+.env.*
+!.env.example
+AIDBRIDGE-KEYS.txt
+*KEYS*.txt
+.venv/
+venv/
+__pycache__/
+node_modules/
+dist/
+aidbridge.db
+backend/aidbridge.db
